@@ -1,5 +1,5 @@
 # Definition
 
-#Foundational terms and concepts
+# Foundational terms and concepts
 
-#Applications
+# Applications
