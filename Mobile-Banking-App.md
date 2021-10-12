@@ -1,3 +1,3 @@
 # Definition
 
-# Foundation terms and concepts
+# Foundational terms and concepts
