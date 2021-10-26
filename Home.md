@@ -46,5 +46,5 @@ The Vision is to enable curious minds to access this rich repository of discover
   organization, digressing from core topic, trivia and random information which is not value adding to the said topic 
   9. Avoid directly copying text/ information to form a major part of the content. Please state source, citations, wherever applicable. Read from 
   multiple sources, condense the information to fit it in the context of your framework for the purpose of building a knowledge repository here
-  10. As your upgrade and update yourself, continue tending to the knowledge base created here and updating it simultaneously for the benefit of the 
+  10. As you upgrade and update yourself, continue tending to the knowledge base created here by updating it simultaneously for the benefit of the 
   community
