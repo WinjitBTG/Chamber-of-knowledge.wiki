@@ -31,7 +31,7 @@ The Vision is to enable curious minds to access this rich repository of discover
 * Use headers "h1" "h2" "h3" to structure your content and present it in an organized way
 * Before you create a "New Page" on a topic, make sure there is no existing page for that topic
 * In case you are updating an existing page, ensure your content is unique and not already presented on the page
-* A general writing guidelines are:
+* Writing guide:
   1. Start: Definition of the core topic. A description succinctly describing the key elements of the topic. Usually, a couple of sentences are 
   sufficient
   2. An introductory paragraph at the beginning of the overview body. The introduction expands on the description and gives a basic explanation of the 
