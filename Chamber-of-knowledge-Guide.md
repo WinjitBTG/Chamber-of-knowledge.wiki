@@ -40,7 +40,7 @@ The Vision is to enable curious minds to access this rich repository of discover
   4. Connect the various pieces of information presented, to enable readers to connect the dots and completely understand the subject. This 
   can be done by emphasizing on a sequential step or chronological order of event or the next logical step with adequate explanation
   5. A suggestion would be start with a little bit of history, background, timeline structure so far and state any recent news/ trends on the subject
-  6. Use images, diagrams, data rich tables to present your information. Be creative!
+  6. Be creative! Create your own framework that best suits a given topic 
   7. Please follow standard English Grammar rules. Use upper case and punctuations mindfully. Peer reviewing your work before submitting is recommended
   8. Avoid unstructured information, fragmented sentences, giving advice to readers or sharing your personal opinions, speaking on behalf of the 
   organization, digressing from core topic, trivia and random information which is not value adding to the said topic 
