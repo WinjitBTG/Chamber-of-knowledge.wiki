@@ -25,7 +25,7 @@ The Vision is to enable curious minds to access this rich repository of discover
 * Step 3: To create a new topic- go to "New Page" Add a topic in the header and update content in the section below and Save
 * Step 4: To update an existing topic- Click on the topic from "Pages" section and edit the page. Update and Save
 
-# What are the guidelines for update this wiki?
+# What are the guidelines for updating this wiki?
 
 * Read, research and plan your content
 * Use headers "h1" "h2" "h3" to structure your content and present it in an organized way
