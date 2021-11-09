@@ -1,7 +1,7 @@
 
 # Definition
 
-A non-fungible token (NFT) is a unique and non-interchangeable unit of data stored on a digital ledger (blockchain). 
+A non-fungible token (NFT) is a unique and non-interchangeable unit of data stored on a digital ledger. 
 
 Source: https://lat.ms/3CjH9ai
 
