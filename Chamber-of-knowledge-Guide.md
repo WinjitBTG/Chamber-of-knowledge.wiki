@@ -20,7 +20,7 @@ The Vision is to enable curious minds to access this rich repository of discover
 
 # How to update this wiki?
 
-* Step 1: Go to WinjitBTG's public repository- "Chamber-ofknowledge"
+* Step 1: Go to WinjitBTG's public repository- "Chamber-of-knowledge"
 * Step 2: Go to Wiki
 * Step 3: To create a new topic- go to "New Page" Add a topic in the header and update content in the section below and Save
 * Step 4: To update an existing topic- Click on the topic from "Pages" section and edit the page. Update and Save
