@@ -25,4 +25,21 @@ Reference: https://bit.ly/3GjwmiC
 
 NFT's are listed, bought on sold on NFT Marketplaces. Here is a [comparative study](https://iwinjit.sharepoint.com/:x:/r/sites/btg/_layouts/15/Doc.aspx?sourcedoc=%7Bc30ad2c2-779b-4c4a-b641-ea31a46d02ea%7D&action=default&uid=%7BC30AD2C2-779B-4C4A-B641-EA31A46D02EA%7D&ListItemId=17509&ListId=%7BF9C0443D-753B-4D9A-AEE2-D47E7DC0FD40%7D&odsp=1&env=prod)of a popular NFT marketplaces
 
+# NFTs Open Editions
+
+Concept:
+•Editions are a way for creators to mint a limited supply of identical NFTs at a fixed price.
+•Open Editions are the opposite of “Limited Editions”. Open Edition NFT implies NFTs can be minted based on the demand. The limitation factor here is generally the time (duration) 
+
+Mechanism:
+
+•A small window of time is announced wherein an open edition piece is made available to buy for buyers
+•Start time and duration is to be announced for an open edition. For example NFT Open Editions are available for 15 mins starting at 6pm on 25th November 2021
+•During this time there will be no limitation of how many NFTs are available. However, after the time is up, these will be no longer available to purchase.
+•Within this time the formula will be: No. of pieces bought= No. of pieces minted. Editions use lazy-minting, which means that all of the NFTs are set up cheaply and efficiently, but no NFTs are minted until they are bought
+•Open editions may or may not have Edition numbers. Depends on client requirement. 
+•The pricing of NFTs in an edition will be fixed. Multiple patrons can own an edition, since they come in large quantities. Since early editions are considered more valuable than later editions, patrons are incentivized to participate in a sale immediately
+
+[Examples of Open Edition Drops](https://www.youtube.com/watch?app=desktop&v=BUBc7pJibis)
+
 
