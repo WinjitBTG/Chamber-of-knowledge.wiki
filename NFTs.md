@@ -28,6 +28,7 @@ NFT's are listed, bought on sold on NFT Marketplaces. Here is a [comparative stu
 # NFTs Open Editions
 
 Concept:
+
 •Editions are a way for creators to mint a limited supply of identical NFTs at a fixed price.
 •Open Editions are the opposite of “Limited Editions”. Open Edition NFT implies NFTs can be minted based on the demand. The limitation factor here is generally the time (duration) 
 
