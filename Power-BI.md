@@ -27,12 +27,13 @@ Power BI will enable you to perform real-time stream analytics. It helps you fet
 * Open the Power BI desktop app and click on get data- excel workbook - then select the data set which is there in your system.
 * After selecting the source data file, click on the transform data button.
 * You will be navigated to the PowerBi query screen. You can do data cleaning in Power BI query e.g. removing Null values from the data, changing the column headers, creating custom queries for a specific requirement, changing the data type(Number, Dates, Text) for each column.
-* then click on close and apply
+* Then click on close and apply.
 * Microsoft Power BI has various icons to represent different visualizations. There are charts of all types like bar charts, column charts, stacked bars and columns, pies, half donuts, line graphs, area charts, waterfall charts among others - all represented through icons. Get familiar with these charts.
 * While you have created your dashboard and are off to a good start, it is equally important to learn which type of chart will be most suitable for which kind of data. If not properly considered, data visualization can become misleading.
 * Once you have created your dashboard and populated it with insightful charts, click on the Save button on the toolbar.
 
-To share the dashboard with your colleagues you will have to create a PowerBI service account.  
+To share the dashboard with your colleagues you will have to create a PowerBI service account. 
+With the help of  Data refresh option available in Power BI service, you can schedule the data refresh frequency for your dashboard.   
  
 [Explore Power BI dashboards ](https://community.powerbi.com/t5/Data-Stories-Gallery/bd-p/DataStoriesGallery)
 
