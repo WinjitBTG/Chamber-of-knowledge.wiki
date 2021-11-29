@@ -23,18 +23,19 @@ Power BI allows you to gain insights from data and turn those insights into acti
 Power BI will enable you to perform real-time stream analytics. It helps you fetch data from multiple sensors and social media sources to get access to real-time analytics, so you are always ready to make business decisions.
 
 ## Steps to create your dashboard in Power BI 
-* Download the Power BI desktop app in your system.
-* Open the Power BI desktop app and click on get data- excel workbook - then select the data set which is there in your system.
-* After selecting the source data file, click on the transform data button.
-* You will be navigated to the PowerBi query screen. You can do data cleaning in Power BI query e.g. removing Null values from the data, changing the column headers, creating custom queries for a specific requirement, changing the data type(Number, Dates, Text) for each column.
-* Then click on close and apply.
-* Microsoft Power BI has various icons to represent different visualizations. There are charts of all types like bar charts, column charts, stacked bars and columns, pies, half donuts, line graphs, area charts, waterfall charts among others - all represented through icons. Get familiar with these charts.
-* While you have created your dashboard and are off to a good start, it is equally important to learn which type of chart will be most suitable for which kind of data. If not properly considered, data visualization can become misleading.
-* Once you have created your dashboard and populated it with insightful charts, click on the Save button on the toolbar.
+1. Download the Power BI desktop app in your system.
+1. Open the Power BI desktop app and click on get data- excel workbook - then select the data set which is there in your system.
+1. After selecting the source data file, click on the transform data button.
+1. You will be navigated to the PowerBi query screen. You can do data cleaning in Power BI query e.g. removing Null values from the data, changing the column headers, creating custom queries for a specific requirement, changing the data type(Number, Dates, Text) for each column.
+1. Then click on close and apply.
+1. Microsoft Power BI has various icons to represent different visualizations. There are charts of all types like bar charts, column charts, stacked bars and columns, pies, half donuts, line graphs, area charts, waterfall charts among others - all represented through icons. Get familiar with these charts.
+1. While you have created your dashboard and are off to a good start, it is equally important to learn which type of chart will be most suitable for which kind of data. If not properly considered, data visualization can become misleading.
+1. Once you have created your dashboard and populated it with insightful charts, click on the Save button on the toolbar.
 
-To share the dashboard with your colleagues you will have to create a PowerBI service account. 
-With the help of  Data refresh option available in Power BI service, you can schedule the data refresh frequency for your dashboard.   
- 
+* To share the dashboard with your colleagues you will have to create a PowerBI service account. 
+* With the help of  Data refresh option available in Power BI service, you can schedule the data refresh frequency for your dashboard.   
+
+
 [Explore Power BI dashboards ](https://community.powerbi.com/t5/Data-Stories-Gallery/bd-p/DataStoriesGallery)
 
  
