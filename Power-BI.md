@@ -1,8 +1,8 @@
-# What is PowerBI?
+# What is Power BI?
 
 Power BI is a Business Intelligence and Data Visualization tool for converting data from various data sources into interactive dashboards and analysis reports. Power BI offers cloud-based services for interactive visualizations with a simple interface for end-users to create their own reports and dashboards.
 
-## Why PowerBi?
+## Why Power BI?
 
 1. Access to Volumes of Data from Multiple Sources
 Power BI can access vast volumes of data from multiple sources. It allows you to view, analyze, and visualize vast quantities of data that cannot be opened in Excel. Some of the important data sources available for Power BI are Excel, CSV, XML, JSON, pdf, etc. To establish a live connection between the PowerBi dashboard and Data set organizations use connectors like SharePoint and SQL database. Power BI uses powerful compression algorithms to import and cache the data within the.PBIX file.
@@ -22,7 +22,7 @@ Power BI allows you to gain insights from data and turn those insights into acti
 6. Real-time Stream Analytics
 Power BI will enable you to perform real-time stream analytics. It helps you fetch data from multiple sensors and social media sources to get access to real-time analytics, so you are always ready to make business decisions.
 
-## Steps to create your dashboard in PowerBI 
+## Steps to create your dashboard in Power BI 
 * Download the Power BI desktop app in your system.
 * Open the Power BI desktop app and click on get data- excel workbook - then select the data set which is there in your system.
 * After selecting the source data file, click on the transform data button.
@@ -34,6 +34,6 @@ Power BI will enable you to perform real-time stream analytics. It helps you fet
 
 To share the dashboard with your colleagues you will have to create a PowerBI service account.  
  
-
+[Explore Power BI dashboards ](https://community.powerbi.com/t5/Data-Stories-Gallery/bd-p/DataStoriesGallery)
 
  
