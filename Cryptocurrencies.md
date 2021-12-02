@@ -9,7 +9,7 @@ In 2009, January 3, the first decentralized cryptocurrency, Bitcoin, was created
 The first type of crypto currency was Bitcoin, which remains the most-used, valuable and popular crpto. As of March 2021, there were over 18.6 million bitcoins in circulation with a total market cap of around $927 billion.
 The competing tokens, cryptocurrencies, and other types of digital assets was created that are not bitcoin are collectively known as alternative cryptocurrencies (altcoins). Some of altcoins are as follows:
 * Litecoin
-* Peercoin
-* Namecoin
 * Ethereum
+* Ripple
+* Stablecoins
 * Cardana
