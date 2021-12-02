@@ -43,4 +43,13 @@ Mechanism:
 
 [Examples of Open Edition Drops](https://www.youtube.com/watch?app=desktop&v=BUBc7pJibis)
 
+# NFT's Drawing/Raffle
+* A lottery where the winner gets to buy the NFT for the value price 
+* A specific number of ppl will enter the competition at a specific time and there will be entry fee while entering the competition
+* At the end of the time frame there will be only one winner
+* This is a recent form of drops implemented with limited editions to prevent bots from grabbing them.
+* Users can bid and enter with raffle tickets to potentially win some the NFTs that will be up for grabs.
+* The NFT drawing is a new concept to bring a whole new dimension to DeFi, staking, NFTs, and the heavily booming GameFi metaverse industry. Through connecting partners in Token ecosystem
+
+Raffle/Drawing NFT (https://youtu.be/Yc-tYYGfsLg)
 
