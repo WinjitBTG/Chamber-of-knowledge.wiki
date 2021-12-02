@@ -51,5 +51,5 @@ Mechanism:
 * Users can bid and enter with raffle tickets to potentially win some the NFTs that will be up for grabs.
 * The NFT drawing is a new concept to bring a whole new dimension to DeFi, staking, NFTs, and the heavily booming GameFi metaverse industry. Through connecting partners in Token ecosystem
 
-Raffle/Drawing NFT (https://youtu.be/Yc-tYYGfsLg)
+[Raffle NFT](https://youtu.be/Yc-tYYGfsLg)
 
