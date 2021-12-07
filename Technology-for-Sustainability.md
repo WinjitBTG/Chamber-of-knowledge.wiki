@@ -1,5 +1,3 @@
-## Examples
-
 # Definition
 Sustainable technology is a term that describes innovation that considers natural resources and fosters economic and social development. The main goal of these technologies is to drastically reduce environmental and ecological risks and create a sustainable product
 
