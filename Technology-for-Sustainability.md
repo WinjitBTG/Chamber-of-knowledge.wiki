@@ -17,3 +17,5 @@ Renewable energy continues to become cheaper and more accessible. Solar panels c
 Carbon capture and storage (CCS) allows industry to capture carbon at its source, compress it, and move it to a suitable permanent storage site. The technology not only has the potential to significantly reduce greenhouse-gas emissions. Several industries are already working to put captured carbon dioxide to profitable use, including manufacturers who use captured carbon to make plastics, such as polyurethane. 
 ## Hydrogen in energy transition
 Hydrogen-led pathways to cleaning up the environment forecast hydrogen powering more than 400 million cars, 15 to 20 million buses, and more than 20 percent of passenger ships and locomotives by 2050. Although battery-powered electric vehicles exhibit overall higher fuel efficiency, hydrogen-powered fuel cells can store more energy with less weight. This makes them an ideal solution for heavy cargo vehicles that must travel long distances. Hydrogen-powered fuel cell vehicles could help the world meet its goal of decreasing carbon dioxide emissions by 60 percent.
+
+# Criteria
