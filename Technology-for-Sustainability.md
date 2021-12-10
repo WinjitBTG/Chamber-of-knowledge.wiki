@@ -21,4 +21,7 @@ Hydrogen-led pathways to cleaning up the environment forecast hydrogen powering 
 # Criteria
 ## Cost of Technology
 Affordability of the technology is an important indicator for the wider use since cost is the major factor in encouraging or discouraging the application of appropriate technology in developing countries
-## 
+## Risk Factor
+It is an important factor to find out how smoothly technology works in the local production system and system that explains to what degree is the technology system dependent or system independent. This indicates the need for understanding two types of risk - internal and external. Although analysis of risk is necessary before applying new technology, it is almost impossible to remove all the risk
+## Evolutionary capacity of Technology
+If the chosen device is static, it will relatively reflect the short lived solutions to a much larger problem. The technology which supports the continuation of development by enhancing capability to expand can be expected to compete at the regional, national and international level
