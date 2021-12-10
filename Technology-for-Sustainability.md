@@ -8,7 +8,7 @@ Sustainability in Technology can be defined in a few ways
 
 # Technology Innovations
 ## Public Electric Transport
-Introducing eBuses. Their total cost of ownership (TCO) is lower due to their independence from pricey diesel. They also eliminate local particulates, including SOx, NOx, and CO2, all major issues in most cities.
+Introduction of electric vehicles for public transport can be one of the most significant steps towards a green ecosystem. Electric buses may have higher capital costs but they also provide with significant economic benefits due to reduced maintenance and fuel costs. They also eliminate local particulates, including SOx, NOx, and CO2, all major issues in most cities.
 ## Clean Energy Storage
 The new age of electric vehicles has rapidly expanded the market for lithium and cobalt batteries—and drastically reduced their price. With prices for batteries rapidly dropping, they are proving valuable to reduce power costs, increase reliability and resiliency, and make power systems more flexible to operate. 
 ## Accessible Solar Power
