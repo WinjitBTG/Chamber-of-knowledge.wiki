@@ -30,3 +30,7 @@ A device used by utility companies to collect information about energy consumpti
 
 
 # Applications
+IoT has got many applications in our day-to-day life. Some of them are mentioned below:
+
+Amazon Go:
+Amazon Go are the retail shops set up by Amazon. What sets them apart from the conventional store is that there are no registers or cashiers here. A customer can walk in, pick up the items required and walk out. The sensors attached at various points in the store will automatically detect the items picked up and charge the customer accordingly. These stores work with the Amazon Go app which is available for both iOS and Android. The app will be linked with the customer’s Amazon account for billing. The customer receives a copy of the bill when leaving the store.
