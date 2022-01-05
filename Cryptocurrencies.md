@@ -48,3 +48,37 @@ The competing tokens, cryptocurrencies, and other types of digital assets was cr
 * “Standard” GC tokens daily have some probability of “blossoming” and acquiring NFT art, giving even “standard” tokens collectability.
 
 [GC token](https://iwinjit-my.sharepoint.com/:b:/r/personal/madhurimab_winjit_com/Documents/Pre%20sales/Global%20Change_11152021_V1.3.pdf?csf=1&web=1&e=1YsePY)
+
+# Cryptocurrency Characteristics
+
+Features:
+
+* Transactions are tied to a random sequence of data and not to the owner identity that includes personal and company data
+* Absence of government regulations eliminates fees and restrictions that could prove advantageous to users
+* Cryptocurrency flow is not regulated by financial authorities / institutions
+* They are stored in private wallets, secured via a private key
+* Transaction data is dispersed across network since it is controlled directly by cryptocurrency holders
+* Virtual cryptocurrency transactions are not dependent on user location and process is immediate
+* Due to lack of institutional supervision, no organization can help in reversing cryptocurrency transactions
+* Example: A Bored Ape NFT got sold for 1/100th of its original cryptocurrency value and due to the irreversible nature of these transactions, a huge loss occurred
+* Holders can use cryptocurrency via rapidly developing tools and services
+* These services can be funded directly from crypto wallets via solutions enabling conversion and exchange
+
+Dis-advantages:
+
+* Rate of cryptocurrency transactions is much lower than credit / debit card transactions
+* Speed of transaction cannot be improved unless until infrastructure is improved
+* They are prone to cybersecurity breaches, falling into the hands of hackers
+* Example: Multiple ICOs (Initial Coin Offerings) were hacked leading to a loss of $473 Million
+* A heavy security infrastructure is required to keep it safe
+* Price Volatility and Lack of Inherent Value are major problems that can be overcome by linking cryptocurrency to tangible and intangible losses (As quoted by Warren Buffet)
+* No strict regulations for cryptocurrency due to which investment risk is very high
+
+Applications:
+
+* Access to Personal Finance
+* Smart Contracts
+* Internet of Things
+* Digitized Metals
+* NFT Transactions
+* Investing in Crypto Market 
