@@ -55,7 +55,7 @@ Mechanism:
 
 # NFT Characteristics
 
-Features: 
+# 1.Features: 
 
 * Each NFT has a unique property stored in token metadata making them unique in nature and non-replicable
 * They are stored in blockchain network making certification available on multiple networks providing an ownership proof of the digital asset
@@ -63,14 +63,14 @@ Features:
 * NFTs guarantee ownership of the asset transferred
 * They are easily transferable and fraud proof
 
-Advantages:
+# 2. Advantages:
 
 * They are non-distributable and cannot be shared amongst numerous owners helping in preventing risk of NFT duplication
 * They are produced on Blockchain linking them to unique data. Immutability is what makes NFTs unique
 * For in-game objects, gamers can create NFTs that the players can keep in their digital wallets
 * As per the smart contracts principle, criteria must be set between buyer and owner for NFT ownership transfer
 
-Dis-advantages:
+# 3. Dis-advantages:
 
 * The NFT Market is very speculative and its hard to tell whether its actually a long-term investment or just a fad
 * Current value is based on emotive quality of NFTs
