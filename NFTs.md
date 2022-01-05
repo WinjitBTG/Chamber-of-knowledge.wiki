@@ -55,7 +55,7 @@ Mechanism:
 
 # NFT Characteristics
 
-# 1. Features: 
+## 1. Features: 
 
 * Each NFT has a unique property stored in token metadata making them unique in nature and non-replicable
 * They are stored in blockchain network making certification available on multiple networks providing an ownership proof of the digital asset
@@ -63,14 +63,14 @@ Mechanism:
 * NFTs guarantee ownership of the asset transferred
 * They are easily transferable and fraud proof
 
-# 2. Advantages:
+## 2. Advantages:
 
 * They are non-distributable and cannot be shared amongst numerous owners helping in preventing risk of NFT duplication
 * They are produced on Blockchain linking them to unique data. Immutability is what makes NFTs unique
 * For in-game objects, gamers can create NFTs that the players can keep in their digital wallets
 * As per the smart contracts principle, criteria must be set between buyer and owner for NFT ownership transfer
 
-# 3. Dis-advantages:
+## 3. Disadvantages:
 
 * The NFT Market is very speculative and its hard to tell whether its actually a long-term investment or just a fad
 * Current value is based on emotive quality of NFTs
@@ -91,7 +91,7 @@ NFT Platform created by Winjit for Monster buds is based on creation and minting
 
 [A review video on Monster buds - How it's prices are soaring and how it grabbed attention of all the cryptocurrency people and other blockchain communities](https://www.youtube.com/watch?v=vXn8NQeeYHQ)
 
-# Monsterbuds Marketplace
+## Monsterbuds Marketplace
 
 This is the place where all the collectibles are listed and filters can be applied to view specific collectibles
 
@@ -115,7 +115,7 @@ Following details will be displayed on each collectible card:
 
 [Marketplace for Monster Buds](https://monsterbuds.io/marketplace)
 
-# Monsterbuds NFT - Minting a new seed 
+## Monsterbuds NFT - Minting a new seed 
 
 New users joining the platform will be able to mint a new seed
 
@@ -137,7 +137,7 @@ Breeding will take place between 2 or more fully developed monster buds. (Exampl
 
 Breeding request expires after 24 hours. On completion of transaction, cooldown period will be initiated. 
 
-# Buying and selling the Monster Buds
+## Buying and selling the Monster Buds
 
 Every monster bud has a buy button wherein price listed by owner is mentioned. Users can click on "Buy now" to complete the transaction. 
 
