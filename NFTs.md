@@ -137,7 +137,7 @@ Breeding will take place between 2 or more fully developed monster buds. (Exampl
 
 Breeding request expires after 24 hours. On completion of transaction, cooldown period will be initiated. 
 
-# Buying and selling the monster buds
+# Buying and selling the Monster Buds
 
 Every monster bud has a buy button wherein price listed by owner is mentioned. Users can click on "Buy now" to complete the transaction. 
 
