@@ -64,7 +64,7 @@ The competing tokens, cryptocurrencies, and other types of digital assets was cr
 * Holders can use cryptocurrency via rapidly developing tools and services
 * These services can be funded directly from crypto wallets via solutions enabling conversion and exchange
 
-# 2. Dis-advantages
+# 2. Dis-Advantages
 
 * Rate of cryptocurrency transactions is much lower than credit / debit card transactions
 * Speed of transaction cannot be improved unless until infrastructure is improved
