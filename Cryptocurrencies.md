@@ -49,9 +49,9 @@ The competing tokens, cryptocurrencies, and other types of digital assets was cr
 
 [GC token](https://iwinjit-my.sharepoint.com/:b:/r/personal/madhurimab_winjit_com/Documents/Pre%20sales/Global%20Change_11152021_V1.3.pdf?csf=1&web=1&e=1YsePY)
 
-# Cryptocurrency Characteristics
+# Characteristics
 
-# 1. Features
+## 1. Features
 
 * Transactions are tied to a random sequence of data and not to the owner identity that includes personal and company data
 * Absence of government regulations eliminates fees and restrictions that could prove advantageous to users
@@ -64,7 +64,7 @@ The competing tokens, cryptocurrencies, and other types of digital assets was cr
 * Holders can use cryptocurrency via rapidly developing tools and services
 * These services can be funded directly from crypto wallets via solutions enabling conversion and exchange
 
-# 2. Dis-Advantages
+## 2. Disadvantages
 
 * Rate of cryptocurrency transactions is much lower than credit / debit card transactions
 * Speed of transaction cannot be improved unless until infrastructure is improved
@@ -74,7 +74,7 @@ The competing tokens, cryptocurrencies, and other types of digital assets was cr
 * Price Volatility and Lack of Inherent Value are major problems that can be overcome by linking cryptocurrency to tangible and intangible losses (As quoted by Warren Buffet)
 * No strict regulations for cryptocurrency due to which investment risk is very high
 
-# 3. Applications
+## 3. Applications
 
 * Access to Personal Finance
 * Smart Contracts
