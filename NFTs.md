@@ -55,7 +55,7 @@ Mechanism:
 
 # NFT Characteristics
 
-# 1.Features: 
+# 1. Features: 
 
 * Each NFT has a unique property stored in token metadata making them unique in nature and non-replicable
 * They are stored in blockchain network making certification available on multiple networks providing an ownership proof of the digital asset
