@@ -77,4 +77,16 @@ Mechanism:
 * NFT is a token of authenticity, but it doesn't imply that it can be controlled considering the fact that a lot of photos, videos and a lot of GIFs can be copied 
 * A lot of computing power is required for entering records in blockchain for NFT which imposes a big question on sustainability of blockchain that imposes a serious threat to the environment
 * Although technology behind NFT is secure, a lot of exchanges and platforms are not
-* Under cyber-security breaches, several NFTs have been stolen  
+* Under cyber-security breaches, several NFTs have been stolen 
+
+# Monster buds NFT (Winjit Project)
+
+SKT Ventures is a US-based company, desirous of developing an NFT Marketplace, which is a platform built around a concept of listing characters on the NFT Marketplace which are Cannabis-inspired. 
+
+These characters are unique, imaginary and up for sale on the marketplace.
+
+NFT Platform created by Winjit for Monster buds is based on creation and minting of NFT Tokens including smart contracts and is packaged as a De-Centralized app (DApp)
+
+[Website link] (https://monsterbuds.io/home) 
+
+[A review video on Monster buds - How it's prices are soaring and how it grabbed attention of all the cryptocurrency people and other blockchain communities] (https://www.youtube.com/watch?v=vXn8NQeeYHQ)
