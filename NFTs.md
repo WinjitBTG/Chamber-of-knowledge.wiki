@@ -87,6 +87,6 @@ These characters are unique, imaginary and up for sale on the marketplace.
 
 NFT Platform created by Winjit for Monster buds is based on creation and minting of NFT Tokens including smart contracts and is packaged as a De-Centralized app (DApp)
 
-[Website link] (https://monsterbuds.io/home) 
+[Monster buds Website link](https://monsterbuds.io/home) 
 
-[A review video on Monster buds - How it's prices are soaring and how it grabbed attention of all the cryptocurrency people and other blockchain communities] (https://www.youtube.com/watch?v=vXn8NQeeYHQ)
+[A review video on Monster buds - How it's prices are soaring and how it grabbed attention of all the cryptocurrency people and other blockchain communities](https://www.youtube.com/watch?v=vXn8NQeeYHQ)
