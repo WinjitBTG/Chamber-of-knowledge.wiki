@@ -79,7 +79,7 @@ Mechanism:
 * Although technology behind NFT is secure, a lot of exchanges and platforms are not
 * Under cyber-security breaches, several NFTs have been stolen 
 
-# Monster buds NFT (Winjit Project)
+# Monster Buds NFT (Winjit Project)
 
 SKT Ventures is a US-based company, desirous of developing an NFT Marketplace, which is a platform built around a concept of listing characters on the NFT Marketplace which are Cannabis-inspired. 
 
@@ -90,3 +90,61 @@ NFT Platform created by Winjit for Monster buds is based on creation and minting
 [Monster buds Website link](https://monsterbuds.io/home) 
 
 [A review video on Monster buds - How it's prices are soaring and how it grabbed attention of all the cryptocurrency people and other blockchain communities](https://www.youtube.com/watch?v=vXn8NQeeYHQ)
+
+# Monsterbuds Marketplace:
+
+This is the place where all the collectibles are listed and filters can be applied to view specific collectibles
+
+Following filters can be applied:
+
+1. Attributes
+2. Body Part
+3. Color
+4. Stage
+5. Price
+
+Following details will be displayed on each collectible card:
+
+(a.) Character artwork
+(b.) Character name (Randomly generated)
+(c.) Breed count
+(d.) Price in Ether / USD ($)
+(e.) "Smoke Button" - This acts as a like button with count mentioned (Example: 500 users have smoked this bud)
+(f.) Only a logged in user would be able to smoke these cards
+(g.) Smoke cooldown is 420 minutes - Bud will turn them to fire for 1 minute then switch back to regular bud with smoke. That way, we don't have a full site consisting of smoked buds all the time
+
+# Monsterbuds NFT - Minting a new seed 
+
+New users joining the platform will be able to mint a new seed
+
+Seed purchase is limited to 28 seeds per crypto wallet. After logging in, user will be able to mint in 28 seeds.
+
+The users will go through 5 stages:
+
+Stage 1 :- Individual seed - No characteristics will be assigned
+
+Stage 2 :- Plant in a pot 
+
+Stage 3 :- Simple seeding
+
+Stage 4 :- Mini bud sprout
+
+Stage 5 :- Final monster bud form with all 8 characteristics and 8 body parts assigned to it
+
+Breeding will take place between 2 or more fully developed monster buds. (Example: If 1st and 2nd generation breed, baby will be a 3rd gen) (Baby bud generation obtained by breeding = Higher generation + 1)
+
+Breeding request expires after 24 hours. On completion of transaction, cooldown period will be initiated. 
+
+# Buying and selling the monster buds
+
+Every monster bud has a buy button wherein price listed by owner is mentioned. Users can click on "Buy now" to complete the transaction. 
+
+5% of the price on which the bud has been sold for will be charged to the buyer out of which 2.5% goes to SKT Ventures whereas the remaining 2.5% will remain in a separate community smart contract.
+
+This smart contract needs buyer address, seller address, the NFT and 2.5% fee amount linked to this transaction which will be maintained with all details separately.
+
+Every monster bud owned, will have a "Buy now" where owner can add Buy now price, expiry date and listing / de-listing the bud on the marketplace. Owner can even flag it for "No expiry".
+
+
+
+
