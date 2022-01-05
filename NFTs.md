@@ -113,6 +113,8 @@ Following details will be displayed on each collectible card:
 (f.) Only a logged in user would be able to smoke these cards
 (g.) Smoke cooldown is 420 minutes - Bud will turn them to fire for 1 minute then switch back to regular bud with smoke. That way, we don't have a full site consisting of smoked buds all the time
 
+[Marketplace for Monster Buds](https://monsterbuds.io/marketplace)
+
 # Monsterbuds NFT - Minting a new seed 
 
 New users joining the platform will be able to mint a new seed
