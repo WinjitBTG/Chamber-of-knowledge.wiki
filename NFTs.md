@@ -91,7 +91,7 @@ NFT Platform created by Winjit for Monster buds is based on creation and minting
 
 [A review video on Monster buds - How it's prices are soaring and how it grabbed attention of all the cryptocurrency people and other blockchain communities](https://www.youtube.com/watch?v=vXn8NQeeYHQ)
 
-# Monsterbuds Marketplace:
+# Monsterbuds Marketplace
 
 This is the place where all the collectibles are listed and filters can be applied to view specific collectibles
 
