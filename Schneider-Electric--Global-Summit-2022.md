@@ -18,7 +18,7 @@ Further short term challenges are expected. Key pointers being:
 
 1. Strengthening the core: Health & Safety + Trust
 2. Customer First: Supply Chain + Quality + Electronics
-3. High Double Digit in 3S: Services + Software + Sustainability and Prosumer (A customer involved in designing / customizing product as per his / her needs)
+3. Incremental Growth Drivers: Services + Software + Sustainability and Prosumer (A customer involved in designing / customizing product as per his / her needs)
 4. Transform: Growth Mindset
 
 ## 1. Strengthening the core
