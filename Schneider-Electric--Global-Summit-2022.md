@@ -22,7 +22,7 @@ Further short term challenges are expected. Key pointers being:
 4. Transform: Growth Mindset
 
 
-## Looking Ahead (2022 and Beyond):
+## Looking Ahead (2022 and Beyond)
 
 Schneider Electric's strategy for more long-term ambitious growth:
 
