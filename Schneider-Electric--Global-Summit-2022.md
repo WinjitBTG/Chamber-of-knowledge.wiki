@@ -8,11 +8,11 @@ It is a Fortune Global 500 Company publicly traded on Euronext Exchange, and is 
 
 Recently last year in May 2021, as per Gartner's closely watched annual ranking of Corporate Supply Chains, Schneider Electric was ranked 4th and has been amongst the top 5 for 2 consecutive years.
 
-## Mission of Schneider Electric
+# Mission of Schneider Electric
 
 To be a digital partner for sustainability and efficiency
 
-## Priorities for 2022
+# Priorities for 2022
 
 Further short term challenges are expected. Key pointers being:
 
