@@ -21,15 +21,6 @@ Further short term challenges are expected. Key pointers being:
 3. High Double Digit in 3S: Services + Software + Sustainability and Prosumer (A customer involved in designing / customizing product as per his / her needs)
 4. Transform: Growth Mindset
 
-
-## Looking Ahead (2022 and Beyond)
-
-Schneider Electric's strategy for more long-term ambitious growth:
-
-1. Accelerating Core Markets: Products and Systems
-2. Incremental Growth Drivers: Services + Software + Sustainability and Prosumer
-3. Unique Operating Model: Integrated + Open + Multi-Hub + ESG
-
 ## 1. Strengthening the core
 
 (i.) Health and Safety:
@@ -70,3 +61,12 @@ Work together to:
 R&D: Define electronics strategy and make tough decisions in hardware and firmware
 
 Suppliers: Think and act strategically
+
+
+## Looking Ahead (2022 and Beyond)
+
+Schneider Electric's strategy for more long-term ambitious growth:
+
+1. Accelerating Core Markets: Products and Systems
+2. Incremental Growth Drivers: Services + Software + Sustainability and Prosumer
+3. Unique Operating Model: Integrated + Open + Multi-Hub + ESG
