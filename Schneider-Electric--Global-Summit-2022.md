@@ -20,3 +20,53 @@ Further short term challenges are expected. Key pointers being:
 2. Customer First: Supply Chain + Quality + Electronics
 3. High Double Digit in 3S: Services + Software + Sustainability and Prosumer (A customer involved in designing / customizing product as per his / her needs)
 4. Transform: Growth Mindset
+
+
+## Looking Ahead (2022 and Beyond):
+
+Schneider Electric's strategy for more long-term ambitious growth:
+
+1. Accelerating Core Markets: Products and Systems
+2. Incremental Growth Drivers: Services + Software + Sustainability and Prosumer
+3. Unique Operating Model: Integrated + Open + Multi-Hub + ESG
+
+## 1. Strengthening the core
+
+(i.) Health and Safety:
+
+Safety is always the first priority
+
+1. Staying vigilant is more important than ever
+2. Vaccines encouraged / mandated should be in line with the local guidance provided
+3. Think Digital First - Hybrid work model to become the new normal
+4. Reinforcement of mental and physical health
+
+(ii.) Trust
+
+Key Stakeholders:
+
+1. Teams
+2. Communities
+3. Customers and Partners
+4. Investors
+
+Important parameters:
+
+1. Ethics
+2. Cybersecurity
+3. Safety
+4. Sustainability
+5. Quality
+
+## 2. Customer First
+
+Performance is from order to delivery
+
+Work together to:
+1. Anticipate and manage allocations
+2. Structure for bottlenecks
+3. Be bold on forecasting
+
+R&D: Define electronics strategy and make tough decisions in hardware and firmware
+
+Suppliers: Think and act strategically
