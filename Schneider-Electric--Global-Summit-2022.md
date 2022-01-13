@@ -143,41 +143,59 @@ Schneider Electric's strategy for more long-term ambitious growth:
 1. Products:
 
 (i.) E-Commerce / Digital Experience
+
 (ii.) Innovation / Multi hub
+
 (iii.) Connectable products
+
 (iv.) Medium / Minimum new product
 
 2. Systems:
 
 (i.) Transactionalization
+
 (ii.) Better Systems
+
 (iii.) Green and Digital
+
 (iv.) Native Service Ready
+
 (v.) System Traceability
 
 3. Services:
 
 (i.) CapEx to OpEx to recurring
+
 (ii.) Installed Base Coverage
+
 (iii.) Digital (Advisor Enabled)
+
 (iv.) Scale through partners
 
 4. Software:
 
 (i.) C-level opener
+
 (ii.) One unified asset lifecycle management
+
 (iii.) One data
+
 (iv.) One UX
+
 (v.) Sales Execution
 
 5. Sustainability:
 
 (i.) C-level opener
+
 (ii.) Consulting ESS
+
 (iii.) Pull-through
 
 6. Prosumer:
 
 (i.) Rest/Single family home
+
 (ii.) C&I Micro Grids: AlphaStruxure / GreenStruxure
+
 (iii.) Utility and VPP
