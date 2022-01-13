@@ -130,7 +130,7 @@ Schneider Electric is uniquely positioned to win:
 4. Wiser Energy Center
 5. External Investments
 
-## Looking Ahead (2022 and Beyond)
+# Looking Ahead (2022 and Beyond)
 
 Schneider Electric's strategy for more long-term ambitious growth:
 
