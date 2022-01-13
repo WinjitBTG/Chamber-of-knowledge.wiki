@@ -140,7 +140,8 @@ Schneider Electric's strategy for more long-term ambitious growth:
 
 # Strategic Priority (New ambitions for 2022 and Beyond)
 
-1. Products:
+## 1. Products
+
 
 (i.) E-Commerce / Digital Experience
 
@@ -150,7 +151,8 @@ Schneider Electric's strategy for more long-term ambitious growth:
 
 (iv.) Medium / Minimum new product
 
-2. Systems:
+## 2. Systems
+
 
 (i.) Transactionalization
 
@@ -162,7 +164,8 @@ Schneider Electric's strategy for more long-term ambitious growth:
 
 (v.) System Traceability
 
-3. Services:
+## 3. Services
+
 
 (i.) CapEx to OpEx to recurring
 
@@ -172,7 +175,8 @@ Schneider Electric's strategy for more long-term ambitious growth:
 
 (iv.) Scale through partners
 
-4. Software:
+## 4. Software
+
 
 (i.) C-level opener
 
@@ -184,7 +188,8 @@ Schneider Electric's strategy for more long-term ambitious growth:
 
 (v.) Sales Execution
 
-5. Sustainability:
+## 5. Sustainability
+
 
 (i.) C-level opener
 
@@ -192,7 +197,8 @@ Schneider Electric's strategy for more long-term ambitious growth:
 
 (iii.) Pull-through
 
-6. Prosumer:
+## 6. Prosumer
+
 
 (i.) Rest/Single family home
 
