@@ -138,7 +138,7 @@ Schneider Electric's strategy for more long-term ambitious growth:
 2. Incremental Growth Drivers: Services + Software + Sustainability and Prosumer
 3. Unique Operating Model: Integrated + Open + Multi-Hub + ESG
 
-## Strategic Priority (New ambitions for 2022 and Beyond):
+## Strategic Priority (New ambitions for 2022 and Beyond)
 
 1. Products:
 
