@@ -19,7 +19,8 @@ It consists of pieces of records that reflect any events that occurred for that 
 ## Digital Identity Designation 
 DID can be indexed to a certain profile and can be bound to any items on Metaverse blockchain. User can still use address-based digital assets. With DID, user can issue, transfer, collateralize and secure digital assets without having to rely on wallet address.
 
-**# Use cases**
+# Use cases
+
 1.	**Selling an Art **
 
 Let's consider someone buys a parcel of land for 3000 MANA on decentral and metaverse, and for that lands, he paid $2000. (considering the equivalent value of MANA for 1 dollar)
