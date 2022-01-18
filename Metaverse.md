@@ -20,3 +20,10 @@ It consists of pieces of records that reflect any events that occurred for that 
 DID can be indexed to a certain profile and can be bound to any items on Metaverse blockchain. User can still use address-based digital assets. With DID, user can issue, transfer, collateralize and secure digital assets without having to rely on wallet address.
 
 # Use cases
+1.	Selling an Art 
+Let's consider someone buys a parcel of land for 3000 MANA on decentral and metaverse, and for that lands, he paid $2000. (considering the equivalent value of MANA for 1 dollar)
+Now how can he make money out of it?
+•	Consider He builds virtual gallery in purchased decentraland to showcase some NFT arts like paintings, Jewellery designs. 
+•	Artist/he can promote their work on decentraland and curious visitors will make his land more popular, results in increasing the land value. Active participation in decentraand translates directly to a higher land value and it’s not individual that are investing in the community. 
+
+As long as people are using this world as a domain for the creation, purchase, and sale of NFTs, the land will hold value.
