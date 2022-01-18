@@ -43,3 +43,9 @@ As long as people are using this world as a domain for the creation, purchase, a
 
 * In metaverse, all this can be possible and a pair of spectacles is all you need to augment the real-world things around us virtually. 
 * Although metaverse’s virtual world is not real, it is very close to reality. The metaverse is supposed to get even more exciting and real with technological advancement. As the next big innovation, meta is working on ‘haptic gloves’ to enable the sensation of touching for users.
+
+**3.	Virtual Businesses and Markets**
+* With the increasing implementation of the metaverse, enterprises are coming out the two-dimensional surface of e-commerce and adopting life-like virtualized spaces for a profound experience.
+* Like, e-commerce business owners can interact with merchants in a virtual space using AR/VR technologies and perform trading formalities such as products inspection, finalizing a deal, negotiation, etc. Plus, they can better impact customers using interactive and realistic marketing content rather than relying on digital marketing tactics.
+* With many new business concepts, metaverse technology also complements the creation, ownership, and trading of digital assets and tokenized versions of real-world assets to empower cryptos and NFTs.
+
