@@ -49,3 +49,9 @@ As long as people are using this world as a domain for the creation, purchase, a
 * Like, e-commerce business owners can interact with merchants in a virtual space using AR/VR technologies and perform trading formalities such as products inspection, finalizing a deal, negotiation, etc. Plus, they can better impact customers using interactive and realistic marketing content rather than relying on digital marketing tactics.
 * With many new business concepts, metaverse technology also complements the creation, ownership, and trading of digital assets and tokenized versions of real-world assets to empower cryptos and NFTs.
 
+**4.	Virtual Office Space**
+* Throughout the pandemic, we have become accustomed to Zoom, Skype, Microsoft Teams, and other communication tools to provide us with virtual communication. However, the metaverse can take this to the next level by providing participants with a virtual office space that will make it feel like everybody is in the same room together. 
+* To make it more interactive companies create an avatar-based hybrid of virtual reality and mixed reality environments that turn remote work into a meaningful and productive experience by offering a fully customizable solution for virtual training, offices, events, trade shows, and conferences.
+* Instead of staring at a screen all day, participants get to explore and engage in a number of ways. 
+* Virtual reality developers can create a customized virtual workspace in the Metaverse that will best suit your employees and the company management
+
