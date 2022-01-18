@@ -19,8 +19,8 @@ It consists of pieces of records that reflect any events that occurred for that 
 ## Digital Identity Designation 
 DID can be indexed to a certain profile and can be bound to any items on Metaverse blockchain. User can still use address-based digital assets. With DID, user can issue, transfer, collateralize and secure digital assets without having to rely on wallet address.
 
-# Use cases
-1.	Selling an Art 
+**# Use cases**
+1.	**Selling an Art **
 
 Let's consider someone buys a parcel of land for 3000 MANA on decentral and metaverse, and for that lands, he paid $2000. (considering the equivalent value of MANA for 1 dollar)
 
@@ -30,3 +30,15 @@ Now how can he make money out of it?
 * Artist/he can promote their work on decentraland and curious visitors will make his land more popular, results in increasing the land value. Active participation in decentraand translates directly to a higher land value and it’s not individual that are investing in the community. 
 
 As long as people are using this world as a domain for the creation, purchase, and sale of NFTs, the land will hold value.
+
+
+2.	**Virtual Real estate**
+
+* We all understand the current situation around the world, which has completely changed during the COVID-19. 
+* Shopping malls have temporarily shut down, organizations have adopted remote working models, and people have isolated themselves from huge gatherings, meet-ups, and other events.
+* However, we all miss those in-person interactions, unique office environments, and gatherings. Imagine you are thinking about a friend. Suddenly, you call that friend, ask him for a meet-up, and he arrives you in a couple of minutes. 
+
+**Can this be possible? Yes, it is. Welcome to the world, which is beyond fantasies and imagination.**
+
+* In metaverse, all this can be possible and a pair of spectacles is all you need to augment the real-world things around us virtually. 
+* Although metaverse’s virtual world is not real, it is very close to reality. The metaverse is supposed to get even more exciting and real with technological advancement. As the next big innovation, meta is working on ‘haptic gloves’ to enable the sensation of touching for users.
