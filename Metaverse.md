@@ -39,7 +39,7 @@ As long as people are using this world as a domain for the creation, purchase, a
 * Shopping malls have temporarily shut down, organizations have adopted remote working models, and people have isolated themselves from huge gatherings, meet-ups, and other events.
 * However, we all miss those in-person interactions, unique office environments, and gatherings. Imagine you are thinking about a friend. Suddenly, you call that friend, ask him for a meet-up, and he arrives you in a couple of minutes. 
 
-**Can this be possible? Yes, it is. Welcome to the world, which is beyond fantasies and imagination.**
+Can this be possible? Yes, it is. Welcome to the world, which is beyond fantasies and imagination.
 
 * In metaverse, all this can be possible and a pair of spectacles is all you need to augment the real-world things around us virtually. 
 * Although metaverse’s virtual world is not real, it is very close to reality. The metaverse is supposed to get even more exciting and real with technological advancement. As the next big innovation, meta is working on ‘haptic gloves’ to enable the sensation of touching for users.
