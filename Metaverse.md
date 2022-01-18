@@ -21,7 +21,7 @@ DID can be indexed to a certain profile and can be bound to any items on Metaver
 
 # Use cases
 
-1.	**Selling an Art **
+**1.Selling an Art**
 
 Let's consider someone buys a parcel of land for 3000 MANA on decentral and metaverse, and for that lands, he paid $2000. (considering the equivalent value of MANA for 1 dollar)
 
