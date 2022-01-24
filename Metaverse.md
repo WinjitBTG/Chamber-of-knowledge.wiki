@@ -21,7 +21,7 @@ DID can be indexed to a certain profile and can be bound to any items on Metaver
 
 # Use cases
 
-**1.Selling an Art**
+### 1.Selling an Art
 
 Let's consider someone buys a parcel of land for 3000 MANA on decentral and metaverse, and for that lands, he paid $2000. (considering the equivalent value of MANA for 1 dollar)
 
@@ -33,7 +33,7 @@ Now how can he make money out of it?
 As long as people are using this world as a domain for the creation, purchase, and sale of NFTs, the land will hold value.
 
 
-2.	**Virtual Real estate**
+### 2.Virtual Real estate
 
 * We all understand the current situation around the world, which has completely changed during the COVID-19. 
 * Shopping malls have temporarily shut down, organizations have adopted remote working models, and people have isolated themselves from huge gatherings, meet-ups, and other events.
@@ -44,12 +44,12 @@ Can this be possible? Yes, it is. Welcome to the world, which is beyond fantasie
 * In metaverse, all this can be possible and a pair of spectacles is all you need to augment the real-world things around us virtually. 
 * Although metaverse’s virtual world is not real, it is very close to reality. The metaverse is supposed to get even more exciting and real with technological advancement. As the next big innovation, meta is working on ‘haptic gloves’ to enable the sensation of touching for users.
 
-**3.	Virtual Businesses and Markets**
+### 3.	Virtual Businesses and Markets
 * With the increasing implementation of the metaverse, enterprises are coming out the two-dimensional surface of e-commerce and adopting life-like virtualized spaces for a profound experience.
 * Like, e-commerce business owners can interact with merchants in a virtual space using AR/VR technologies and perform trading formalities such as products inspection, finalizing a deal, negotiation, etc. Plus, they can better impact customers using interactive and realistic marketing content rather than relying on digital marketing tactics.
 * With many new business concepts, metaverse technology also complements the creation, ownership, and trading of digital assets and tokenized versions of real-world assets to empower cryptos and NFTs.
 
-**4.	Virtual Office Space**
+### 4.Virtual Office Space
 * Throughout the pandemic, we have become accustomed to Zoom, Skype, Microsoft Teams, and other communication tools to provide us with virtual communication. However, the metaverse can take this to the next level by providing participants with a virtual office space that will make it feel like everybody is in the same room together. 
 * To make it more interactive companies create an avatar-based hybrid of virtual reality and mixed reality environments that turn remote work into a meaningful and productive experience by offering a fully customizable solution for virtual training, offices, events, trade shows, and conferences.
 * Instead of staring at a screen all day, participants get to explore and engage in a number of ways. 
